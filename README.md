@@ -1,18 +1,18 @@
 # Waalid Kaab Android releases
 
-Latest release: [Waalid Kaab 2.14.1](https://github.com/hogaamiye/Waalid-Kaab-Release/releases/tag/v2.14.1).
+Latest release: [Waalid Kaab 2.14.2](https://github.com/hogaamiye/Waalid-Kaab-Release/releases/tag/v2.14.2).
 
-- [Parent 2.14.0 - build 53](https://github.com/hogaamiye/Waalid-Kaab-Release/releases/download/v2.14.1/waalid-kaab-parent-build-53.apk)
-- [Companion 2.14.1 - build 55](https://github.com/hogaamiye/Waalid-Kaab-Release/releases/download/v2.14.1/waalid-kaab-companion-build-55.apk)
+- [Parent 2.14.2 - build 54](https://github.com/hogaamiye/Waalid-Kaab-Release/releases/download/v2.14.2/waalid-kaab-parent-build-54.apk)
+- [Companion 2.14.1 - build 55](https://github.com/hogaamiye/Waalid-Kaab-Release/releases/download/v2.14.2/waalid-kaab-companion-build-55.apk)
 - [Online USB setup](https://hogaamiye.github.io/Waalid-Kaab-Release/)
 
-Companion 2.14.1 (build 55) adds first-launch invitation capture. On the updated family connection page, tap Download and connect, allow clipboard access, install and tap Open. An unpaired Companion recognizes the private, expiring invitation and opens the supervision consent screen. Child consent and parent approval remain required. If clipboard access is blocked or the invitation expires, use Open Companion and connect or ask for a fresh invitation. Parent stays at 2.14.0 (build 53), unchanged.
+Parent 2.14.2 (build 54) fixes startup being stuck on HTTP 401 Unauthenticated when a saved login is rejected. It returns to sign-in with a clear message, handles idle-state recovery, and protects a newer login from late old-session responses. Server authentication remains required. No backend deployment, migration or .env changes are needed for this fix.
 
-Deploy the matching private backend update to enable the new download page. Preserve the hosted .env, APP_KEY, database and uploads, then run php artisan migrate --force and php artisan optimize:clear. No new environment keys are required. Backend files are not included here.
+Companion remains 2.14.1 (build 55), unchanged. Its first-launch invitation capture still needs the matching private backend download-page update supplied previously. Managed QR enrollment, standard connection links and USB/wireless setup remain available. Standard APK installation alone does not grant Device Owner.
 
-Managed QR enrollment, standard setup links and USB/wireless computer setup remain available. Standard APK installation alone does not grant Device Owner. Physical Samsung first-launch capture still needs validation. This release does not claim to fix the reported package-parsing error.
+Recent Parent versions can stage this update through a background checker using public rollout policy and GitHub, even when the parent login is rejected. Open the app online and allow Android time to download. Installation permission and confirmation may be required. If no prompt appears, use the direct Parent APK as a manual fallback.
 
-Check an APK locally on your phone at https://hogaamiye.github.io/Waalid-Kaab-Release/apk-check.html; no file is uploaded.
+Check a Companion APK locally on your phone at https://hogaamiye.github.io/Waalid-Kaab-Release/apk-check.html; no file is uploaded. The reported Samsung parsing issue remains separate from this Parent authentication fix.
 
 Install over existing apps without uninstalling. Parent 2.8.1 and 2.9.0 require a one-time manual Parent APK installation to receive the automatic checker. Later versions check for updates automatically; Android may require installation confirmation.
 
