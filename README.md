@@ -1,12 +1,12 @@
 # Waalid Kaab Android releases
 
-Latest release: [Waalid Kaab 2.14.3](https://github.com/hogaamiye/Waalid-Kaab-Release/releases/tag/v2.14.3).
+Latest release: [Waalid Kaab 2.14.4](https://github.com/hogaamiye/Waalid-Kaab-Release/releases/tag/v2.14.4).
 
-- [Parent 2.14.2 - build 54](https://github.com/hogaamiye/Waalid-Kaab-Release/releases/download/v2.14.3/waalid-kaab-parent-build-54.apk)
-- [Companion 2.14.3 - build 56](https://github.com/hogaamiye/Waalid-Kaab-Release/releases/download/v2.14.3/waalid-kaab-companion-build-56.apk)
+- [Parent 2.14.2 - build 54](https://github.com/hogaamiye/Waalid-Kaab-Release/releases/download/v2.14.4/waalid-kaab-parent-build-54.apk)
+- [Companion 2.14.4 - build 57](https://github.com/hogaamiye/Waalid-Kaab-Release/releases/download/v2.14.4/waalid-kaab-companion-build-57.apk)
 - [Online USB setup](https://hogaamiye.github.io/Waalid-Kaab-Release/)
 
-Companion 2.14.3 (build 56) adds compact Focus Lock cards and a Quran hub with direct listening, ayah selection and voice-first Somali or Arabic practice. Parent 2.14.2 (build 54) includes the saved-session recovery fix.
+Companion 2.14.4 (build 57) adds the Focus Lock grid and online listening and offline downloads from the Quran catalog. It also changes the order of AI audio startup to address a possible cause of the reported crash.
 
 Check a Companion APK locally on your phone at https://hogaamiye.github.io/Waalid-Kaab-Release/apk-check.html.
 
